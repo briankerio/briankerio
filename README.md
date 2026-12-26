@@ -1,14 +1,14 @@
 ## Hi, I'm Brian Kerio
 
-**ML Engineer · Software Engineer · IoT & Robotics**
+**Machine Learning Engineer · Software Engineer · IoT & Robotics**
 
-🌐 [briankerio.com](https://briankerio.com)
+[briankerio.com](https://briankerio.com)
 
 I train models, build the software that serves them, and connect them to real hardware.
 
-- **AI:** I build transformers from scratch in PyTorch, fine-tune open models like Qwen3-4B with QLoRA, and train computer vision models for medical imaging.
+- **Artificial Intelligence:** I build transformers from scratch in PyTorch, fine-tune open models like Qwen3-4B with QLoRA, and train computer vision models for medical imaging.
 - **Software engineering:** I ship full-stack platforms in Python and TypeScript, including M-Pesa payments, utility token vending, and a live emergency operations center.
-- **IoT & robotics:** I build with ESP32, Arduino Uno R4 and Raspberry Pi, including ultrasonic sensors streaming live readings to a mobile app and a keypad terminal that opens a servo-driven gate once a cashless payment is verified.
+- **Internet Of Things & robotics:** I build with ESP32, Arduino Uno R4 and Raspberry Pi, including ultrasonic sensors streaming live readings to a mobile app and a keypad terminal that opens a servo-driven gate once a cashless payment is verified.
 
 **Currently**
 
