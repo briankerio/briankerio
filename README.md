@@ -2,11 +2,13 @@
 
 **ML Engineer · Software Engineer · IoT & Robotics**
 
+🌐 [briankerio.com](https://briankerio.com)
+
 I train models, build the software that serves them, and connect them to real hardware.
 
-- **AI:** I build GPT- and Claude-style transformers from scratch in PyTorch and pure Python, covering tokenization, attention, training and text generation. I fine-tune open models like Qwen3-4B with QLoRA on a single 16 GB GPU and serve them through secure REST APIs. I also train computer vision models for brain MRI classification.
-- **Software engineering:** I ship full-stack platforms in Python and TypeScript, from APIs and databases to web and mobile apps. That includes M-Pesa payments and student wallets, prepaid utility token vending, and a live emergency operations center with incident dispatch and real-time ambulance tracking.
-- **IoT & robotics:** ESP32, Arduino Uno R4 and Raspberry Pi builds with sensors and servos.
+- **AI:** I build transformers from scratch in PyTorch, fine-tune open models like Qwen3-4B with QLoRA, and train computer vision models for medical imaging.
+- **Software engineering:** I ship full-stack platforms in Python and TypeScript, including M-Pesa payments, utility token vending, and a live emergency operations center.
+- **IoT & robotics:** I build with ESP32, Arduino Uno R4 and Raspberry Pi, including ultrasonic sensors streaming live readings to a mobile app and a keypad terminal that opens a servo-driven gate once a cashless payment is verified.
 
 **Currently**
 
@@ -42,4 +44,4 @@ I train models, build the software that serves them, and connect them to real ha
 
 ## Contact
 
-[Website](https://briankerio.com) · [LinkedIn](https://linkedin.com/in/BrianKerio) · [X](https://x.com/realbrianKerio) · [Email](mailto:briankerio47@gmail.com)
+[briankerio.com](https://briankerio.com) · [LinkedIn](https://linkedin.com/in/BrianKerio) · [X](https://x.com/realbrianKerio) · [Email](mailto:briankerio47@gmail.com)
