@@ -1,20 +1,12 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Brian Kerio, Machine Learning Engineer" width="100%">
-  </picture>
-</p>
-
 ## Hi, I'm Brian Kerio
 
 **ML Engineer · Software Engineer · IoT & Robotics**
 
 I train models, build the software that serves them, and connect them to real hardware.
 
-- **AI:** LLMs from scratch in PyTorch, QLoRA fine-tuning, and computer vision
-- **Software:** full-stack platforms for payments, utilities and healthcare
-- **IoT & robotics:** ESP32 sensors, servo-driven access gates, and a 3D farm drone app
+- **AI:** I build GPT- and Claude-style transformers from scratch in PyTorch and pure Python, covering tokenization, attention, training and text generation. I fine-tune open models like Qwen3-4B with QLoRA on a single 16 GB GPU and serve them through secure REST APIs. I also train computer vision models for brain MRI classification.
+- **Software engineering:** I ship full-stack platforms in Python and TypeScript, from APIs and databases to web and mobile apps. That includes M-Pesa payments and student wallets, prepaid utility token vending, and a live emergency operations center with incident dispatch and real-time ambulance tracking.
+- **IoT & robotics:** ESP32, Arduino Uno R4 and Raspberry Pi builds with sensors and servos.
 
 **Currently**
 
@@ -44,7 +36,7 @@ I train models, build the software that serves them, and connect them to real ha
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Arduino Uno R4](https://img.shields.io/badge/Arduino_Uno_R4-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white)
 
