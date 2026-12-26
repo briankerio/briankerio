@@ -20,8 +20,8 @@ I train models, build the software that serves them, and connect them to real ha
 | Project | What it is |
 |---|---|
 | [LLMs from Scratch](https://github.com/briankerio/llm) | GPT- and Claude-style transformers built step by step in PyTorch |
+| [SquirrelGPT](https://github.com/briankerio/SquirrelGPT) | GPT-style transformer in pure Python with zero ML framework dependencies |
 | [Dyniq-Qwen-1](https://github.com/briankerio/fine-tune-Qwen-model) | Qwen3-4B fine-tuned with QLoRA on a single 16 GB GPU, served through a Flask API |
-| [Brain Tumor Classification](https://github.com/briankerio/Briantumor-classification) | MRI scan classifier with a Streamlit explainability app |
 | [Machakos EOC](https://github.com/briankerio/MACHAKOS-NMS) | Emergency dispatch platform with live ambulance GPS tracking |
 | [PaySpark](https://github.com/briankerio/PaySpark) | ESP32 terminal that unlocks access once a cashless payment is verified |
 | [Farmly](https://github.com/briankerio/3D-Drones-flutter) | 3D farm drone app with auto-pilot crop scanning and spot-spraying |
