@@ -2,7 +2,7 @@
 
 **ML Engineer · Software Engineer · IoT & Robotics**
 
-🌐 [briankerio.com](https://briankerio.com)
+ [briankerio.com](https://briankerio.com)
 
 I train models, build the software that serves them, and connect them to real hardware.
 
