@@ -2,42 +2,52 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Brian Kerio" width="100%">
+    <img src="assets/banner-light.svg" alt="Brian Kerio, Machine Learning Engineer" width="100%">
   </picture>
 </p>
 
-<p align="center">
-  <b>Machine Learning Engineer · Software Engineer · IoT & Robotics</b>
-</p>
+## Hi, I'm Brian Kerio
 
-<p align="center">
-  <a href="https://briankerio.com">Website</a> ·
-  <a href="https://linkedin.com/in/BrianKerio">LinkedIn</a> ·
-  <a href="https://x.com/realbrianKerio">X</a> ·
-  <a href="mailto:briankerio47@gmail.com">Email</a>
-</p>
+**ML Engineer · Software Engineer · IoT & Robotics**
 
-## About
+I train models, build the software that serves them, and connect them to real hardware.
 
-I build and fine-tune language models, write the software around them, and connect code to hardware with ESP32 and sensors.
+- **AI:** LLMs from scratch in PyTorch, QLoRA fine-tuning, and computer vision
+- **Software:** full-stack platforms for payments, utilities and healthcare
+- **IoT & robotics:** ESP32 sensors, servo-driven access gates, and a 3D farm drone app
 
-ML Engineer at [Millenium Solutions E.A Ltd](https://www.millenium.co.ke/) and Co-Founder of [Cognisync Solutions](https://www.cognisync.co.ke/).
+**Currently**
 
-## Projects
+- Machine Learning Engineer at [Millenium Solutions E.A Ltd](https://www.millenium.co.ke/)
+- Co-Founder at [Cognisync Solutions](https://www.cognisync.co.ke/) with [Jay Yegon](https://github.com/Jay254)
 
-- **[LLMs from Scratch](https://github.com/BKerio/llm):** GPT- and Claude-style models built step by step in PyTorch.
-- **[SquirrelGPT](https://github.com/BKerio/SquirrelGPT):** a GPT-style transformer in pure Python, with no ML frameworks.
-- **[Dyniq-Qwen-1](https://github.com/BKerio/fine-tune-Qwen-model):** Qwen3-4B fine-tuned with QLoRA on a single 16 GB GPU, served through a Flask API.
-- **[PoolPay Automation](https://github.com/BKerio/PoolPay-Automation):** an ESP32 terminal that unlocks a gate after an M-Pesa payment.
-- **[Machakos EOC](https://github.com/BKerio/MACHAKOS-NMS):** emergency dispatch and live ambulance tracking for a county hospital.
+## Selected Projects
+
+| Project | What it is |
+|---|---|
+| [LLMs from Scratch](https://github.com/BKerio/llm) | GPT- and Claude-style transformers built step by step in PyTorch |
+| [Dyniq-Qwen-1](https://github.com/BKerio/fine-tune-Qwen-model) | Qwen3-4B fine-tuned with QLoRA on a single 16 GB GPU, served through a Flask API |
+| [Brain Tumor Classification](https://github.com/BKerio/Briantumor-classification) | MRI scan classifier with a Streamlit explainability app |
+| [Machakos EOC](https://github.com/BKerio/MACHAKOS-NMS) | Emergency dispatch platform with live ambulance GPS tracking |
+| [PoolPay Automation](https://github.com/BKerio/PoolPay-Automation) | ESP32 terminal that opens a gate once an M-Pesa payment is verified |
+| [Farmly](https://github.com/BKerio/3D-Drones-flutter) | 3D farm drone app with auto-pilot crop scanning and spot-spraying |
 
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white)
+
+## Contact
+
+[Website](https://briankerio.com) · [LinkedIn](https://linkedin.com/in/BrianKerio) · [X](https://x.com/realbrianKerio) · [Email](mailto:briankerio47@gmail.com)
