@@ -1,6 +1,6 @@
 ## Hi, I'm Brian Kerio
 
-**ML Engineer · Software Engineer · IoT & Robotics**
+**Machine Learning Engineer · Software Engineer · IoT & Robotics**
 
  [briankerio.com](https://briankerio.com)
 
